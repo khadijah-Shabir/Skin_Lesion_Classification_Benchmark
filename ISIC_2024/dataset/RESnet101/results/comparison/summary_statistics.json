@@ -1,0 +1,12 @@
+{
+  "best_model": "ResNet101",
+  "best_accuracy": 0.9990151222370439,
+  "mean_accuracy": 0.9990151222370439,
+  "std_accuracy": NaN,
+  "model_rankings": [
+    {
+      "Model": "ResNet101",
+      "Accuracy": 0.9990151222370439
+    }
+  ]
+}

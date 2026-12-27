@@ -1,0 +1,12 @@
+{
+  "best_model": "AlexNet",
+  "best_accuracy": 0.9058247974315854,
+  "mean_accuracy": 0.9058247974315854,
+  "std_accuracy": NaN,
+  "model_rankings": [
+    {
+      "Model": "AlexNet",
+      "Accuracy": 0.9058247974315854
+    }
+  ]
+}

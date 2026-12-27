@@ -1,0 +1,27 @@
+{
+  "model_name": "ResNet50",
+  "timestamp": "2026-02-02T10:32:03.231941",
+  "num_parameters": 23524424,
+  "trainable_parameters": 23524424,
+  "input_size": 224,
+  "num_classes": 8,
+  "class_names": [
+    "AK",
+    "BCC",
+    "BKL",
+    "DF",
+    "MEL",
+    "NV",
+    "SCC",
+    "VASC"
+  ],
+  "device": "cuda:2",
+  "metrics_summary": {
+    "accuracy": 0.6070101760620256,
+    "precision": 0.6372438260663211,
+    "recall": 0.6070101760620256,
+    "f1_score": 0.6151350863584607,
+    "cohen_kappa": 0.49180522723194964,
+    "auc_score": 0.8763232786800516
+  }
+}

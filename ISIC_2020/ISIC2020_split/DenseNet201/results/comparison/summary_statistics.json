@@ -1,0 +1,12 @@
+{
+  "best_model": "DenseNet201",
+  "best_accuracy": 0.9640727717474392,
+  "mean_accuracy": 0.9640727717474392,
+  "std_accuracy": NaN,
+  "model_rankings": [
+    {
+      "Model": "DenseNet201",
+      "Accuracy": 0.9640727717474392
+    }
+  ]
+}

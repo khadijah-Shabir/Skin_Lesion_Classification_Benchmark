@@ -1,0 +1,16 @@
+Classification Report for EfficientNet-B0
+==================================================
+
+              precision    recall  f1-score   support
+
+       akiec       0.61      0.79      0.69        66
+         bcc       0.72      0.86      0.78       103
+         bkl       0.82      0.70      0.76       220
+          df       0.95      0.83      0.88        23
+         mel       0.80      0.61      0.69       223
+          nv       0.92      0.96      0.94      1341
+        vasc       0.95      0.69      0.80        29
+
+    accuracy                           0.88      2005
+   macro avg       0.82      0.78      0.79      2005
+weighted avg       0.88      0.88      0.87      2005

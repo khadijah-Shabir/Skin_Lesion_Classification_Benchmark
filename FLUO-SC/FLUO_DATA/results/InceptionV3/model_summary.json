@@ -1,0 +1,25 @@
+{
+  "model_name": "InceptionV3",
+  "timestamp": "2026-01-19T12:56:54.030579",
+  "num_parameters": 24360172,
+  "trainable_parameters": 24360172,
+  "input_size": 299,
+  "num_classes": 6,
+  "class_names": [
+    "ACK",
+    "BCC",
+    "CCE",
+    "MEL",
+    "NEV",
+    "SEK"
+  ],
+  "device": "cuda:2",
+  "metrics_summary": {
+    "accuracy": 0.6952380952380952,
+    "precision": 0.6724502075648372,
+    "recall": 0.6952380952380952,
+    "f1_score": 0.6798757779069611,
+    "cohen_kappa": 0.5813489865987375,
+    "auc_score": 0.9033331045574042
+  }
+}

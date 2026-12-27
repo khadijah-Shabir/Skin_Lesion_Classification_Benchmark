@@ -1,0 +1,22 @@
+{
+  "model_name": "InceptionV3",
+  "timestamp": "2026-02-17T12:50:29.477065",
+  "num_parameters": 24351718,
+  "trainable_parameters": 24351718,
+  "input_size": 299,
+  "num_classes": 3,
+  "class_names": [
+    "melanoma",
+    "nevus",
+    "seborrheic_keratosis"
+  ],
+  "device": "cuda",
+  "metrics_summary": {
+    "accuracy": 0.7133333333333334,
+    "precision": 0.7254505383990247,
+    "recall": 0.7133333333333334,
+    "f1_score": 0.7160801803340594,
+    "cohen_kappa": 0.46139754810628,
+    "auc_score": 0.8181677221613282
+  }
+}

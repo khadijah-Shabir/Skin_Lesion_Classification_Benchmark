@@ -1,0 +1,12 @@
+{
+  "best_model": "VGG16",
+  "best_accuracy": 0.6238087546438378,
+  "mean_accuracy": 0.6238087546438378,
+  "std_accuracy": NaN,
+  "model_rankings": [
+    {
+      "Model": "VGG16",
+      "Accuracy": 0.6238087546438378
+    }
+  ]
+}

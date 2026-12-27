@@ -1,0 +1,40 @@
+{
+  "best_model": "EfficientNet-B0",
+  "best_accuracy": 0.7587301587301587,
+  "mean_accuracy": 0.7071428571428572,
+  "std_accuracy": 0.04937794671566538,
+  "model_rankings": [
+    {
+      "Model": "EfficientNet-B0",
+      "Accuracy": 0.7587301587301587
+    },
+    {
+      "Model": "VGG16",
+      "Accuracy": 0.7333333333333333
+    },
+    {
+      "Model": "InceptionV3",
+      "Accuracy": 0.7301587301587301
+    },
+    {
+      "Model": "DenseNet201",
+      "Accuracy": 0.7301587301587301
+    },
+    {
+      "Model": "ResNet50",
+      "Accuracy": 0.7111111111111111
+    },
+    {
+      "Model": "MobileNetV2",
+      "Accuracy": 0.7111111111111111
+    },
+    {
+      "Model": "AlexNet",
+      "Accuracy": 0.6857142857142857
+    },
+    {
+      "Model": "ResNet101",
+      "Accuracy": 0.5968253968253968
+    }
+  ]
+}

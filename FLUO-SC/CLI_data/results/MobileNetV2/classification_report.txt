@@ -1,0 +1,15 @@
+Classification Report for MobileNetV2
+==================================================
+
+              precision    recall  f1-score   support
+
+         ACK       0.92      0.75      0.83       112
+         BCC       0.72      0.78      0.75       100
+         CCE       0.14      0.06      0.09        16
+         MEL       0.33      0.25      0.29         4
+         NEV       0.45      0.75      0.56        32
+         SEK       0.68      0.71      0.69        51
+
+    accuracy                           0.71       315
+   macro avg       0.54      0.55      0.53       315
+weighted avg       0.72      0.71      0.71       315

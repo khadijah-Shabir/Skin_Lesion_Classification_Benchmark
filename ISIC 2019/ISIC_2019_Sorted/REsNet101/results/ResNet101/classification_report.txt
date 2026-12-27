@@ -1,0 +1,17 @@
+Classification Report for ResNet101
+==================================================
+
+              precision    recall  f1-score   support
+
+          AK       0.26      0.40      0.31       374
+         BCC       0.46      0.58      0.51       975
+         BKL       0.21      0.35      0.26       660
+          DF       0.23      0.21      0.22        91
+         MEL       0.64      0.30      0.41      1327
+          NV       0.81      0.68      0.74      2495
+         SCC       0.10      0.24      0.14       165
+        VASC       0.39      0.29      0.33       104
+
+    accuracy                           0.51      6191
+   macro avg       0.39      0.38      0.37      6191
+weighted avg       0.59      0.51      0.53      6191

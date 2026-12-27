@@ -1,0 +1,21 @@
+{
+  "model_name": "MobileNetV2",
+  "timestamp": "2026-01-24T15:53:46.219149",
+  "num_parameters": 2226434,
+  "trainable_parameters": 2226434,
+  "input_size": 224,
+  "num_classes": 2,
+  "class_names": [
+    "benign",
+    "malignant"
+  ],
+  "device": "cuda:2",
+  "metrics_summary": {
+    "accuracy": 0.9701880446414921,
+    "precision": 0.96902502701336,
+    "recall": 0.9701880446414921,
+    "f1_score": 0.9696022398346341,
+    "cohen_kappa": 0.1181911890673254,
+    "auc_score": 0.8272077998105395
+  }
+}

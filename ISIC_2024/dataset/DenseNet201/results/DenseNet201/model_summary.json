@@ -1,0 +1,21 @@
+{
+  "model_name": "DenseNet201",
+  "timestamp": "2026-01-24T20:33:33.577334",
+  "num_parameters": 18096770,
+  "trainable_parameters": 18096770,
+  "input_size": 224,
+  "num_classes": 2,
+  "class_names": [
+    "benign",
+    "malignant"
+  ],
+  "device": "cuda:4",
+  "metrics_summary": {
+    "accuracy": 0.9990151222370439,
+    "precision": 0.9980312144582957,
+    "recall": 0.9990151222370439,
+    "f1_score": 0.9985229259710912,
+    "cohen_kappa": 0.0,
+    "auc_score": 0.47276974043161246
+  }
+}

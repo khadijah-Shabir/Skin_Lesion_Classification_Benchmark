@@ -1,0 +1,12 @@
+Classification Report for VGG16
+==================================================
+
+                      precision    recall  f1-score   support
+
+            melanoma       0.55      0.48      0.51       117
+               nevus       0.85      0.78      0.81       393
+seborrheic_keratosis       0.49      0.73      0.59        90
+
+            accuracy                           0.72       600
+           macro avg       0.63      0.67      0.64       600
+        weighted avg       0.74      0.72      0.72       600

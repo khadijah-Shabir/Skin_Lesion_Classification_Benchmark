@@ -1,0 +1,22 @@
+{
+  "model_name": "MobileNetV2",
+  "timestamp": "2026-02-17T15:53:20.918904",
+  "num_parameters": 2227715,
+  "trainable_parameters": 2227715,
+  "input_size": 224,
+  "num_classes": 3,
+  "class_names": [
+    "melanoma",
+    "nevus",
+    "seborrheic_keratosis"
+  ],
+  "device": "cuda",
+  "metrics_summary": {
+    "accuracy": 0.6816666666666666,
+    "precision": 0.735232428044928,
+    "recall": 0.6816666666666666,
+    "f1_score": 0.6940788855263685,
+    "cohen_kappa": 0.4511178803379505,
+    "auc_score": 0.8191281208135428
+  }
+}

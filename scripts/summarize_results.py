@@ -1,0 +1,134 @@
+#!/usr/bin/env python3
+"""Rebuild docs/RESULTS.md and docs/figures/*.png from saved test predictions.
+
+Reads every results/<model>/predictions.csv and metrics.json in the repository.
+No images or model weights are needed. Run from anywhere:
+
+    python scripts/summarize_results.py
+"""
+import json
+from pathlib import Path
+
+import matplotlib
+
+matplotlib.use("Agg")
+import matplotlib.pyplot as plt
+import numpy as np
+import pandas as pd
+from sklearn.metrics import accuracy_score, balanced_accuracy_score, f1_score, recall_score
+
+ROOT = Path(__file__).resolve().parent.parent
+DOCS = ROOT / "docs"
+FIGURES = DOCS / "figures"
+
+# (heading, folder, label treated as the melanoma / malignant class)
+DATASETS = [
+    ("HAM10000", "HAM10000/HAM10000_split", "mel"),
+    ("ISIC 2017", "ISIC_2017/organized_dataset", "melanoma"),
+    ("ISIC 2019", "ISIC 2019/ISIC_2019_Sorted", "MEL"),
+    ("ISIC 2020", "ISIC_2020/ISIC2020_split", "malignant"),
+    ("ISIC 2024", "ISIC_2024/dataset", "malignant"),
+    ("FLUO-SC (clinical)", "FLUO-SC/CLI_data", "MEL"),
+    ("FLUO-SC (fluorescence)", "FLUO-SC/FLUO_DATA", "MEL"),
+]
+MODELS = ["AlexNet", "VGG16", "InceptionV3", "ResNet50", "ResNet101",
+          "DenseNet201", "MobileNetV2", "EfficientNet-B0"]
+
+
+def evaluate(folder, positive):
+    """Return one row of metrics per model found under `folder`, plus the baseline."""
+    rows, baseline = [], None
+    for path in sorted((ROOT / folder).glob("**/predictions.csv")):
+        model = path.parent.name
+        if model not in MODELS or ".ipynb_checkpoints" in path.parts:
+            continue
+        pred = pd.read_csv(path)
+        y, p = pred["True_Label"], pred["Predicted_Label"]
+        saved = json.loads((path.parent / "metrics.json").read_text())
+        accuracy = accuracy_score(y, p)
+        if not np.isclose(accuracy, saved["accuracy"]):
+            raise SystemExit(f"{path}: predictions disagree with metrics.json")
+        rows.append({
+            "Model": model,
+            "Accuracy": accuracy,
+            "Balanced acc.": balanced_accuracy_score(y, p),
+            "Weighted F1": f1_score(y, p, average="weighted"),
+            "Kappa": saved["cohen_kappa"],
+            "ROC AUC": saved["auc_score"],
+            "Mel./malig. recall": recall_score(y, p, labels=[positive], average="macro"),
+        })
+        baseline = (y.value_counts().iloc[0] / len(y), len(y), int((y == positive).sum()))
+    table = pd.DataFrame(rows)
+    table["_order"] = table["Model"].map(MODELS.index)
+    return table.sort_values("_order").drop(columns="_order"), baseline
+
+
+def markdown(table):
+    lines = ["| " + " | ".join(table.columns) + " |",
+             "|" + "---|" * len(table.columns)]
+    best = table.drop(columns="Model").max()
+    for _, row in table.iterrows():
+        cells = [row["Model"]]
+        for column in table.columns[1:]:
+            value = f"{row[column]:.3f}"
+            cells.append(f"**{value}**" if row[column] == best[column] else value)
+        lines.append("| " + " | ".join(cells) + " |")
+    return "\n".join(lines)
+
+
+def heatmap(results, metric, title, filename):
+    grid = np.full((len(MODELS), len(results)), np.nan)
+    for j, table in enumerate(results.values()):
+        for _, row in table.iterrows():
+            grid[MODELS.index(row["Model"]), j] = row[metric]
+    fig, ax = plt.subplots(figsize=(10, 5.5), dpi=160)
+    cmap = plt.get_cmap("Blues").copy()
+    cmap.set_bad("#e5e5e5")
+    image = ax.imshow(np.ma.masked_invalid(grid), cmap=cmap, vmin=0, vmax=1, aspect="auto")
+    ax.set_xticks(range(len(results)), [name.replace(" (", "\n(") for name in results], fontsize=8)
+    ax.set_yticks(range(len(MODELS)), MODELS, fontsize=9)
+    for i in range(grid.shape[0]):
+        for j in range(grid.shape[1]):
+            value = grid[i, j]
+            text = "n/a" if np.isnan(value) else f"{value:.2f}"
+            ax.text(j, i, text, ha="center", va="center", fontsize=8,
+                    color="white" if value > 0.6 else "black")
+    ax.set_title(title, fontsize=11)
+    fig.colorbar(image, ax=ax, fraction=0.025)
+    fig.tight_layout()
+    fig.savefig(FIGURES / filename)
+    plt.close(fig)
+
+
+def main():
+    FIGURES.mkdir(parents=True, exist_ok=True)
+    results, sections = {}, []
+    for name, folder, positive in DATASETS:
+        table, (majority, n_test, n_positive) = evaluate(folder, positive)
+        results[name] = table
+        sections.append(
+            f"## {name}\n\n"
+            f"Test images: {n_test:,}. Melanoma/malignant images in test: {n_positive:,}. "
+            f"Always predicting the largest class scores **{majority:.3f}** accuracy.\n\n"
+            f"{markdown(table)}\n")
+    heatmap(results, "Balanced acc.", "Balanced accuracy (mean per-class recall)",
+            "balanced_accuracy.png")
+    heatmap(results, "ROC AUC", "ROC AUC (weighted one-vs-rest for multiclass)", "roc_auc.png")
+    header = (
+        "# Results\n\n"
+        "Generated by `scripts/summarize_results.py` from the saved predictions. "
+        "Do not edit by hand.\n\n"
+        "Read [LIMITATIONS.md](LIMITATIONS.md) first: the test split was also used to "
+        "choose the best epoch, so these figures are optimistic.\n\n"
+        "- **Balanced acc.** is the mean of per-class recall.\n"
+        "- **Mel./malig. recall** is the share of melanoma (or malignant) test images "
+        "that the model found.\n"
+        "- Bold marks the best value in each column. `n/a` in a figure means no saved run.\n\n"
+        "![Balanced accuracy](figures/balanced_accuracy.png)\n\n"
+        "![ROC AUC](figures/roc_auc.png)\n\n")
+    (DOCS / "RESULTS.md").write_text(header + "\n".join(sections))
+    print(f"Wrote {DOCS / 'RESULTS.md'}")
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,26 @@
+{
+  "model_name": "AlexNet",
+  "timestamp": "2026-01-19T17:09:40.233058",
+  "num_parameters": 57032519,
+  "trainable_parameters": 57032519,
+  "input_size": 224,
+  "num_classes": 7,
+  "class_names": [
+    "akiec",
+    "bcc",
+    "bkl",
+    "df",
+    "mel",
+    "nv",
+    "vasc"
+  ],
+  "device": "cuda:3",
+  "metrics_summary": {
+    "accuracy": 0.7975062344139651,
+    "precision": 0.8270674716164413,
+    "recall": 0.7975062344139651,
+    "f1_score": 0.8072607765554458,
+    "cohen_kappa": 0.6449403465062589,
+    "auc_score": 0.940809196288958
+  }
+}

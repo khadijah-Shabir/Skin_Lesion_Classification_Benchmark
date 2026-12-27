@@ -1,0 +1,11 @@
+Classification Report for MobileNetV2
+==================================================
+
+              precision    recall  f1-score   support
+
+      benign       1.00      1.00      1.00     80134
+   malignant       0.00      0.00      0.00        79
+
+    accuracy                           1.00     80213
+   macro avg       0.50      0.50      0.50     80213
+weighted avg       1.00      1.00      1.00     80213

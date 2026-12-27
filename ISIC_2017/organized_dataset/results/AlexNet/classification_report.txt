@@ -1,0 +1,12 @@
+Classification Report for AlexNet
+==================================================
+
+                      precision    recall  f1-score   support
+
+            melanoma       0.54      0.53      0.53       117
+               nevus       0.88      0.71      0.78       393
+seborrheic_keratosis       0.44      0.81      0.57        90
+
+            accuracy                           0.69       600
+           macro avg       0.62      0.68      0.63       600
+        weighted avg       0.75      0.69      0.70       600

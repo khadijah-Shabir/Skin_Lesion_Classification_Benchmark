@@ -1,0 +1,27 @@
+{
+  "model_name": "VGG16",
+  "timestamp": "2026-02-02T10:24:17.526531",
+  "num_parameters": 134293320,
+  "trainable_parameters": 134293320,
+  "input_size": 224,
+  "num_classes": 8,
+  "class_names": [
+    "AK",
+    "BCC",
+    "BKL",
+    "DF",
+    "MEL",
+    "NV",
+    "SCC",
+    "VASC"
+  ],
+  "device": "cuda:3",
+  "metrics_summary": {
+    "accuracy": 0.6238087546438378,
+    "precision": 0.6574170441189509,
+    "recall": 0.6238087546438378,
+    "f1_score": 0.6274633988262714,
+    "cohen_kappa": 0.5111550549467649,
+    "auc_score": 0.8933363456195553
+  }
+}

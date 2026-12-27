@@ -1,0 +1,11 @@
+Classification Report for AlexNet
+==================================================
+
+              precision    recall  f1-score   support
+
+      benign       0.99      0.91      0.95      6424
+   malignant       0.08      0.41      0.13       117
+
+    accuracy                           0.91      6541
+   macro avg       0.53      0.66      0.54      6541
+weighted avg       0.97      0.91      0.94      6541

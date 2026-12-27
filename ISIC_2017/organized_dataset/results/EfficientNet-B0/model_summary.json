@@ -1,0 +1,22 @@
+{
+  "model_name": "EfficientNet-B0",
+  "timestamp": "2026-02-17T08:11:48.710009",
+  "num_parameters": 4011391,
+  "trainable_parameters": 4011391,
+  "input_size": 224,
+  "num_classes": 3,
+  "class_names": [
+    "melanoma",
+    "nevus",
+    "seborrheic_keratosis"
+  ],
+  "device": "cuda",
+  "metrics_summary": {
+    "accuracy": 0.705,
+    "precision": 0.7333947793211842,
+    "recall": 0.705,
+    "f1_score": 0.7141514150107814,
+    "cohen_kappa": 0.4652406417112299,
+    "auc_score": 0.8319720767534067
+  }
+}

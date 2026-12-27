@@ -1,0 +1,12 @@
+{
+  "best_model": "MobileNetV2",
+  "best_accuracy": 0.9701880446414921,
+  "mean_accuracy": 0.9701880446414921,
+  "std_accuracy": NaN,
+  "model_rankings": [
+    {
+      "Model": "MobileNetV2",
+      "Accuracy": 0.9701880446414921
+    }
+  ]
+}

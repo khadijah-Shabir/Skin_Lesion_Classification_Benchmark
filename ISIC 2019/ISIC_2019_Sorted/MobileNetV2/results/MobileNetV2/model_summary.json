@@ -1,0 +1,27 @@
+{
+  "model_name": "MobileNetV2",
+  "timestamp": "2026-02-02T09:28:31.780612",
+  "num_parameters": 2234120,
+  "trainable_parameters": 2234120,
+  "input_size": 224,
+  "num_classes": 8,
+  "class_names": [
+    "AK",
+    "BCC",
+    "BKL",
+    "DF",
+    "MEL",
+    "NV",
+    "SCC",
+    "VASC"
+  ],
+  "device": "cuda:2",
+  "metrics_summary": {
+    "accuracy": 0.6557906638669035,
+    "precision": 0.6603647085997336,
+    "recall": 0.6557906638669035,
+    "f1_score": 0.6520827014807088,
+    "cohen_kappa": 0.5430784425320321,
+    "auc_score": 0.8972515659985668
+  }
+}
