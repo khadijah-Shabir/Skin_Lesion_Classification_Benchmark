@@ -1,0 +1,15 @@
+Classification Report for VGG16
+==================================================
+
+              precision    recall  f1-score   support
+
+         ACK       0.82      0.71      0.76       112
+         BCC       0.68      0.72      0.70       100
+         CCE       0.43      0.38      0.40        16
+         MEL       0.60      0.75      0.67         4
+         NEV       0.55      0.75      0.63        32
+         SEK       0.69      0.65      0.67        51
+
+    accuracy                           0.69       315
+   macro avg       0.63      0.66      0.64       315
+weighted avg       0.70      0.69      0.69       315

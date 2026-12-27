@@ -1,0 +1,11 @@
+Classification Report for ResNet101
+==================================================
+
+              precision    recall  f1-score   support
+
+      benign       0.98      0.96      0.97      6424
+   malignant       0.05      0.09      0.06       117
+
+    accuracy                           0.95      6541
+   macro avg       0.51      0.53      0.52      6541
+weighted avg       0.97      0.95      0.96      6541

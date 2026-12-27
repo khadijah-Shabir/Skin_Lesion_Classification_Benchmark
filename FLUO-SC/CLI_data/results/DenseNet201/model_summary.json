@@ -1,0 +1,25 @@
+{
+  "model_name": "DenseNet201",
+  "timestamp": "2026-01-19T12:27:29.343717",
+  "num_parameters": 18104454,
+  "trainable_parameters": 18104454,
+  "input_size": 224,
+  "num_classes": 6,
+  "class_names": [
+    "ACK",
+    "BCC",
+    "CCE",
+    "MEL",
+    "NEV",
+    "SEK"
+  ],
+  "device": "cuda",
+  "metrics_summary": {
+    "accuracy": 0.7301587301587301,
+    "precision": 0.740236149040513,
+    "recall": 0.7301587301587301,
+    "f1_score": 0.72879446864876,
+    "cohen_kappa": 0.630439883507474,
+    "auc_score": 0.9085269954675556
+  }
+}

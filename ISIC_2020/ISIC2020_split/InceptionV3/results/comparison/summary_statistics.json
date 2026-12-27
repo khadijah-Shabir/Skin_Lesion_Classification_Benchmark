@@ -1,0 +1,12 @@
+{
+  "best_model": "InceptionV3",
+  "best_accuracy": 0.8570554961015135,
+  "mean_accuracy": 0.8570554961015135,
+  "std_accuracy": NaN,
+  "model_rankings": [
+    {
+      "Model": "InceptionV3",
+      "Accuracy": 0.8570554961015135
+    }
+  ]
+}

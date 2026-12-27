@@ -1,0 +1,25 @@
+{
+  "model_name": "ResNet101",
+  "timestamp": "2026-01-19T15:42:56.804899",
+  "num_parameters": 42512454,
+  "trainable_parameters": 42512454,
+  "input_size": 224,
+  "num_classes": 6,
+  "class_names": [
+    "ACK",
+    "BCC",
+    "CCE",
+    "MEL",
+    "NEV",
+    "SEK"
+  ],
+  "device": "cuda",
+  "metrics_summary": {
+    "accuracy": 0.5968253968253968,
+    "precision": 0.6139413310416483,
+    "recall": 0.5968253968253968,
+    "f1_score": 0.5886834426035301,
+    "cohen_kappa": 0.4421746890512578,
+    "auc_score": 0.8301763565609898
+  }
+}

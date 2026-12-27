@@ -1,0 +1,21 @@
+{
+  "model_name": "ResNet101",
+  "timestamp": "2026-01-25T00:15:00.786026",
+  "num_parameters": 42504258,
+  "trainable_parameters": 42504258,
+  "input_size": 224,
+  "num_classes": 2,
+  "class_names": [
+    "benign",
+    "malignant"
+  ],
+  "device": "cuda:3",
+  "metrics_summary": {
+    "accuracy": 0.948784589512307,
+    "precision": 0.9664108400296874,
+    "recall": 0.948784589512307,
+    "f1_score": 0.9573598879466678,
+    "cohen_kappa": 0.038500607948215415,
+    "auc_score": 0.7581179284946409
+  }
+}

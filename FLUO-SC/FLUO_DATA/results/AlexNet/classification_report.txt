@@ -1,0 +1,15 @@
+Classification Report for AlexNet
+==================================================
+
+              precision    recall  f1-score   support
+
+         ACK       0.82      0.66      0.73       112
+         BCC       0.61      0.83      0.70       100
+         CCE       0.21      0.25      0.23        16
+         MEL       1.00      0.75      0.86         4
+         NEV       0.74      0.53      0.62        32
+         SEK       0.70      0.61      0.65        51
+
+    accuracy                           0.67       315
+   macro avg       0.68      0.60      0.63       315
+weighted avg       0.70      0.67      0.67       315

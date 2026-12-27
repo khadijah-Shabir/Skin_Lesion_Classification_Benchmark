@@ -1,0 +1,15 @@
+Classification Report for ResNet50
+==================================================
+
+              precision    recall  f1-score   support
+
+         ACK       0.78      0.71      0.75       112
+         BCC       0.74      0.58      0.65       100
+         CCE       0.40      0.25      0.31        16
+         MEL       0.50      0.25      0.33         4
+         NEV       0.46      0.81      0.58        32
+         SEK       0.52      0.67      0.58        51
+
+    accuracy                           0.64       315
+   macro avg       0.57      0.55      0.53       315
+weighted avg       0.67      0.64      0.65       315

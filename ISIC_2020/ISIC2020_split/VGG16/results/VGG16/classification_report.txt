@@ -1,0 +1,11 @@
+Classification Report for VGG16
+==================================================
+
+              precision    recall  f1-score   support
+
+      benign       0.98      1.00      0.99      6424
+   malignant       0.42      0.13      0.20       117
+
+    accuracy                           0.98      6541
+   macro avg       0.70      0.56      0.59      6541
+weighted avg       0.97      0.98      0.98      6541

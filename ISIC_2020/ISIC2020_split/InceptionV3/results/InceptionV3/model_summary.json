@@ -1,0 +1,21 @@
+{
+  "model_name": "InceptionV3",
+  "timestamp": "2026-01-24T18:30:57.553814",
+  "num_parameters": 24348900,
+  "trainable_parameters": 24348900,
+  "input_size": 299,
+  "num_classes": 2,
+  "class_names": [
+    "benign",
+    "malignant"
+  ],
+  "device": "cuda:1",
+  "metrics_summary": {
+    "accuracy": 0.8570554961015135,
+    "precision": 0.9698833836719218,
+    "recall": 0.8570554961015135,
+    "f1_score": 0.9074640233293184,
+    "cohen_kappa": 0.052427167317585455,
+    "auc_score": 0.670192440740386
+  }
+}

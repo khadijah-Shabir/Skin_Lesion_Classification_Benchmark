@@ -1,0 +1,25 @@
+{
+  "model_name": "EfficientNet-B0",
+  "timestamp": "2026-01-19T12:33:58.760303",
+  "num_parameters": 4015234,
+  "trainable_parameters": 4015234,
+  "input_size": 224,
+  "num_classes": 6,
+  "class_names": [
+    "ACK",
+    "BCC",
+    "CCE",
+    "MEL",
+    "NEV",
+    "SEK"
+  ],
+  "device": "cuda:2",
+  "metrics_summary": {
+    "accuracy": 0.7047619047619048,
+    "precision": 0.7093576030969257,
+    "recall": 0.7047619047619048,
+    "f1_score": 0.7007587894227398,
+    "cohen_kappa": 0.6013689123542298,
+    "auc_score": 0.891775755307317
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "best_model": "EfficientNet-B0",
+  "best_accuracy": 0.9631554808133312,
+  "mean_accuracy": 0.9631554808133312,
+  "std_accuracy": NaN,
+  "model_rankings": [
+    {
+      "Model": "EfficientNet-B0",
+      "Accuracy": 0.9631554808133312
+    }
+  ]
+}

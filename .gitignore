@@ -1,0 +1,38 @@
+# Datasets: download them yourself, see docs/DATASETS.md
+/HAM10000/ham10000_images_part_*/
+/HAM10000/HAM10000_classified/
+/HAM10000/*.csv
+/ISIC_2017/ISIC-2017_*
+/ISIC 2019/ISIC_2019_Training_Input/
+/ISIC 2019/ISIC_2019_Test_Input/
+/ISIC 2019/*.csv
+/ISIC_2024/ISIC_2024_Training_Input/
+/ISIC_2024/sorted_images/
+/ISIC_2024/*.csv
+train/
+test/
+val/
+
+# Model weights (tens of GB)
+models/
+*.pth
+*.pt
+*.ckpt
+
+# Images and archives. Only the curated figures in docs/ are tracked.
+*.jpg
+*.jpeg
+*.png
+*.zip
+!docs/figures/*.png
+
+# Python / Jupyter / editors
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+.DS_Store
+.vscode/
+.idea/

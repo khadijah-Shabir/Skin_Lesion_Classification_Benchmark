@@ -1,0 +1,21 @@
+{
+  "model_name": "VGG16",
+  "timestamp": "2026-01-24T21:56:38.334459",
+  "num_parameters": 134268738,
+  "trainable_parameters": 134268738,
+  "input_size": 224,
+  "num_classes": 2,
+  "class_names": [
+    "benign",
+    "malignant"
+  ],
+  "device": "cuda:3",
+  "metrics_summary": {
+    "accuracy": 0.9811955358507873,
+    "precision": 0.9741660449355047,
+    "recall": 0.9811955358507873,
+    "f1_score": 0.9762767884254073,
+    "cohen_kappa": 0.18925398221794942,
+    "auc_score": 0.8317886451448094
+  }
+}
